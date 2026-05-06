@@ -74,7 +74,7 @@ The player survives enemy waves using movement, mouse aiming, projectile shootin
 
 - [GitHub Repository](https://github.com/Jason404T/ArenaSurvival-Unity)
 - [Demo Video](https://youtu.be/AjH8d87WDQA)
-
+- [Windows Build](https://github.com/Jason404T/ArenaSurvival-Unity/releases/tag/v1.0)
 ---
 
 ## 3. CollectAndSurvive
